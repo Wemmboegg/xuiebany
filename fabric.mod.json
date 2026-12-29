@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "wizorigins",
+  "version": "1.0.0",
+  "name": "Wizard Origins",
+  "description": "Выбор класса мага в начале игры",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ru.wizorigins.WizOrigins"],
+    "client": ["ru.wizorigins.WizClient"]
+  },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.4", "java": ">=25", "fabric-api": "*" }
+}
